@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SignalLayer Console</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="console-body">
+  <div class="noise"></div>
+  <div class="orb orb-a"></div>
+  <div class="orb orb-b"></div>
+  <header class="topbar shell slim">
+    <div class="brand">
+      <div class="brand-mark">SL</div>
+      <div>
+        <div class="brand-name">SignalLayer Console</div>
+        <div class="brand-sub">live market intelligence sandbox</div>
+      </div>
+    </div>
+    <nav class="nav">
+      <a href="index.html">Back to site</a>
+    </nav>
+  </header>
+
+  <main class="shell console-grid">
+    <section class="panel console-left">
+      <div class="eyebrow">market draft</div>
+      <h1>Gasless-feel review console</h1>
+      <p>Type a market. The engine scores ambiguity, contradiction, and resolution risk instantly.</p>
+      <label for="marketInput">Input</label>
+      <textarea id="marketInput" class="console-input">Will OpenAI launch GPT-6 in 2026?</textarea>
+      <div class="demo-actions">
+        <button id="analyzeBtn" class="button solid">Run analysis</button>
+        <button id="sampleBtn" class="button ghost">Rotate sample</button>
+      </div>
+      <div class="mini-panels">
+        <div class="mini panel-lite">
+          <span>routing mode</span>
+          <strong>prelaunch gate</strong>
+        </div>
+        <div class="mini panel-lite">
+          <span>response class</span>
+          <strong>agent-ready JSON</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel console-right">
+      <div class="console-kpis">
+        <div class="kpi">
+          <span>quality</span>
+          <strong id="qualityScore">69</strong>
+        </div>
+        <div class="kpi">
+          <span>verdict</span>
+          <strong id="launchVerdict">revise</strong>
+        </div>
+        <div class="kpi">
+          <span>duplicates</span>
+          <strong id="dupCount">2</strong>
+        </div>
+      </div>
+      <div class="bars compact">
+        <div class="bar-group"><label>duplicate risk</label><div class="bar"><i id="dupBar" style="width: 55%"></i></div></div>
+        <div class="bar-group"><label>ambiguity risk</label><div class="bar"><i id="ambBar" style="width: 72%"></i></div></div>
+        <div class="bar-group"><label>resolution risk</label><div class="bar"><i id="resBar" style="width: 50%"></i></div></div>
+      </div>
+      <div class="analysis-grid stacked">
+        <div>
+          <h4>Detected flags</h4>
+          <ul id="flagsList"></ul>
+        </div>
+        <div>
+          <h4>Suggested rewrite</h4>
+          <p id="rewriteText"></p>
+        </div>
+      </div>
+      <div class="json-card tall">
+        <div class="json-head">response payload</div>
+        <pre id="jsonOutput"></pre>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

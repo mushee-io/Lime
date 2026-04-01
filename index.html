@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SignalLayer — Intelligence before markets go live</title>
+  <meta name="description" content="API-first market intelligence for Rain builders and AI agents." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="noise"></div>
+  <div class="orb orb-a"></div>
+  <div class="orb orb-b"></div>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark">SL</div>
+      <div>
+        <div class="brand-name">SignalLayer</div>
+        <div class="brand-sub">market intelligence API</div>
+      </div>
+    </div>
+    <nav class="nav">
+      <a href="#how">How it works</a>
+      <a href="#demo">Live demo</a>
+      <a href="#api">API</a>
+      <a href="#pricing">Pricing</a>
+      <a class="button ghost" href="demo.html">Open console</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section shell">
+      <div class="hero-copy panel glass">
+        <div class="eyebrow">built for Rain builders, AI agents, and market operators</div>
+        <h1>Intelligence before markets go live.</h1>
+        <p class="lede">
+          SignalLayer is an API-first quality and intelligence layer that catches duplicate, contradictory,
+          ambiguous, and resolution-risky markets before launch.
+        </p>
+        <div class="cta-row">
+          <a class="button solid" href="demo.html">Launch gasless demo</a>
+          <a class="button ghost" href="#api">See API shape</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-card">
+            <span>duplicate detection</span>
+            <strong>semantic + rule based</strong>
+          </div>
+          <div class="stat-card">
+            <span>latency profile</span>
+            <strong>&lt; 900ms simulated</strong>
+          </div>
+          <div class="stat-card">
+            <span>agent output</span>
+            <strong>machine-readable JSON</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual panel terminal">
+        <div class="terminal-top">
+          <span></span><span></span><span></span>
+          <p>signal/market-intel-runtime</p>
+        </div>
+        <div class="scanlines"></div>
+        <div class="terminal-body">
+          <div class="runtime-pill">gasless workflow feel</div>
+          <div class="terminal-grid">
+            <div class="metric big">
+              <label>market quality</label>
+              <div class="metric-value lime">94 / 100</div>
+              <small>after rewrite + contradiction pruning</small>
+            </div>
+            <div class="metric">
+              <label>duplicates nearby</label>
+              <div class="metric-value">3</div>
+            </div>
+            <div class="metric">
+              <label>resolution risk</label>
+              <div class="metric-value">medium</div>
+            </div>
+            <div class="metric">
+              <label>agent verdict</label>
+              <div class="metric-value">revise</div>
+            </div>
+          </div>
+          <div class="signal-stream">
+            <div><span class="dot good"></span>clustered similar claims across platform</div>
+            <div><span class="dot warn"></span>ambiguous date phrase detected: “at scale”</div>
+            <div><span class="dot good"></span>rewrote to measurable shipment threshold</div>
+            <div><span class="dot good"></span>returned safe_launch=false to agent runtime</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="strip shell">
+      <div class="strip-card">No wallet friction feel</div>
+      <div class="strip-card">Built for autonomous market creation</div>
+      <div class="strip-card">Enterprise-grade review layer</div>
+      <div class="strip-card">API monetization first</div>
+    </section>
+
+    <section id="how" class="section shell">
+      <div class="section-head">
+        <div class="eyebrow">why this matters</div>
+        <h2>Low-quality markets break liquidity, trust, and resolution.</h2>
+      </div>
+      <div class="cards three">
+        <article class="panel feature-card">
+          <div class="chip">01</div>
+          <h3>Duplicate markets</h3>
+          <p>Split liquidity and confuse agents when near-identical claims are launched with slightly different wording.</p>
+        </article>
+        <article class="panel feature-card">
+          <div class="chip">02</div>
+          <h3>Contradictory states</h3>
+          <p>Markets that can both resolve true, or neither resolve cleanly, create disputes and fragile outcome logic.</p>
+        </article>
+        <article class="panel feature-card">
+          <div class="chip">03</div>
+          <h3>Resolution ambiguity</h3>
+          <p>Phrases like “soon,” “at scale,” or unclear data sources explode operational overhead and oracle risk.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section shell workflow">
+      <div class="section-head narrow">
+        <div class="eyebrow">the flow</div>
+        <h2>Designed to sit in the launch path, not beside it.</h2>
+      </div>
+      <div class="timeline panel">
+        <div class="step active">
+          <span>draft market</span>
+          <strong>builder or agent submits text</strong>
+        </div>
+        <div class="step active">
+          <span>inspect</span>
+          <strong>find duplicate + contradiction + ambiguity</strong>
+        </div>
+        <div class="step active">
+          <span>rewrite</span>
+          <strong>produce cleaner launch candidate</strong>
+        </div>
+        <div class="step active">
+          <span>score</span>
+          <strong>return resolution-risk verdict</strong>
+        </div>
+        <div class="step active">
+          <span>route</span>
+          <strong>approve, revise, or block</strong>
+        </div>
+      </div>
+    </section>
+
+    <section id="demo" class="section shell demo-zone">
+      <div class="section-head">
+        <div class="eyebrow">interactive demo</div>
+        <h2>Paste a market. See the system think.</h2>
+      </div>
+      <div class="demo-layout">
+        <div class="panel demo-input">
+          <label for="marketInput">Proposed market</label>
+          <textarea id="marketInput">Will Tesla ship humanoid robots at scale in 2026?</textarea>
+          <div class="demo-actions">
+            <button id="analyzeBtn" class="button solid">Analyze market</button>
+            <button id="sampleBtn" class="button ghost">Load new sample</button>
+          </div>
+          <div class="hint">Fast, clean, frictionless feel — built to feel instant.</div>
+        </div>
+        <div class="panel demo-output">
+          <div class="score-row">
+            <div>
+              <span>quality score</span>
+              <strong id="qualityScore">72</strong>
+            </div>
+            <div>
+              <span>launch verdict</span>
+              <strong id="launchVerdict">revise</strong>
+            </div>
+          </div>
+          <div class="bars">
+            <div class="bar-group"><label>duplicate risk</label><div class="bar"><i id="dupBar" style="width: 62%"></i></div></div>
+            <div class="bar-group"><label>ambiguity risk</label><div class="bar"><i id="ambBar" style="width: 78%"></i></div></div>
+            <div class="bar-group"><label>resolution risk</label><div class="bar"><i id="resBar" style="width: 58%"></i></div></div>
+          </div>
+          <div class="analysis-grid">
+            <div>
+              <h4>Flags</h4>
+              <ul id="flagsList"></ul>
+            </div>
+            <div>
+              <h4>Suggested rewrite</h4>
+              <p id="rewriteText"></p>
+            </div>
+          </div>
+          <div class="json-card">
+            <div class="json-head">agent output</div>
+            <pre id="jsonOutput"></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="api" class="section shell api-section">
+      <div class="section-head">
+        <div class="eyebrow">developer surface</div>
+        <h2>Simple API. Strong machine-readable output.</h2>
+      </div>
+      <div class="cards two">
+        <div class="panel code-card">
+<pre><code>POST /v1/markets/analyze
+{
+  "market": "Will Tesla ship humanoid robots at scale in 2026?",
+  "source": "rain-builder-console",
+  "mode": "prelaunch"
+}</code></pre>
+        </div>
+        <div class="panel code-card">
+<pre><code>{
+  "score": 72,
+  "safe_launch": false,
+  "verdict": "revise",
+  "duplicate_risk": 0.62,
+  "ambiguity_risk": 0.78,
+  "resolution_risk": 0.58,
+  "rewrite": "Will Tesla deliver at least 500 humanoid robots to paying customers by 31 Dec 2026?",
+  "flags": ["ambiguous-term", "unbounded-scale"]
+}</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="section shell pricing-section">
+      <div class="section-head">
+        <div class="eyebrow">pricing model</div>
+        <h2>Built for API revenue, team workflows, and enterprise deployments.</h2>
+      </div>
+      <div class="cards three pricing-cards">
+        <article class="panel price-card">
+          <h3>Usage API</h3>
+          <div class="price">$0.015<span>/analysis</span></div>
+          <p>Per market check, ideal for agent-generated and programmatic launch flows.</p>
+        </article>
+        <article class="panel price-card highlighted">
+          <h3>Team Console</h3>
+          <div class="price">$499<span>/month</span></div>
+          <p>Dashboards, queues, analytics, collaboration, and market rewrite tooling.</p>
+        </article>
+        <article class="panel price-card">
+          <h3>Enterprise</h3>
+          <div class="price">Custom</div>
+          <p>Private deployments, custom policies, dedicated support, and audit exports.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer shell">
+    <div>
+      <div class="brand-name">SignalLayer</div>
+      <p>API-first market intelligence for Rain-native builders and AI agents.</p>
+    </div>
+    <div class="footer-links">
+      <a href="demo.html">Console</a>
+      <a href="#api">API</a>
+      <a href="#pricing">Pricing</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
